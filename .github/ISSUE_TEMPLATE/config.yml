@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: My scooter isn't supported
+    url: https://github.com/bassepeder/scootbatt-scooter-requests
+    about: New scooters and unicycles have a place of their own
